@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yantra '27 | CSE Department Tech Fest</title>
+  <meta name="description" content="Yantra '27 is the annual two-day tech fest of the Computer Science department. Six events, workshops, talks and demos on 12-13 March 2027.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <img src="assets/logo.svg" alt="" width="34" height="34">
+        <span>Yantra <b>'27</b></span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">
+        Menu
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="Main">
+        <ul>
+          <li><a href="#events">Events</a></li>
+          <li><a href="#sponsors">Sponsors</a></li>
+          <li><a class="nav-cta" href="#register">Register</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <p class="eyebrow">12-13 March 2027 &middot; CSE Block, Room C-204</p>
+        <h1>Build something<br>you can brag about.</h1>
+        <p class="tagline">Two days of workshops, talks and demos.</p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#events">See the events</a>
+          <a class="btn btn-ghost" href="#sponsors">Our sponsors</a>
+        </div>
+
+        <div class="countdown" id="countdown" aria-label="Time left until the fest">
+          <div class="countdown-cell"><span id="cd-days">--</span><small>days</small></div>
+          <div class="countdown-cell"><span id="cd-hours">--</span><small>hours</small></div>
+          <div class="countdown-cell"><span id="cd-mins">--</span><small>min</small></div>
+          <div class="countdown-cell"><span id="cd-secs">--</span><small>sec</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="events">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">What is happening</p>
+          <h2>Six events, two days</h2>
+          <p>Pick one track or try them all. Team sizes are on the cards.</p>
+        </div>
+
+        <div class="event-grid">
+          <article class="event-card">
+            <p class="event-tag">Flagship</p>
+            <h3>Code Sprint</h3>
+            <p>Six problems, four hours, any language. Teams of three.</p>
+            <p class="event-meta">12 March &middot; 10:00 am &middot; Lab C-201</p>
+          </article>
+
+          <article class="event-card">
+            <p class="event-tag">Security</p>
+            <h3>Capture the Flag</h3>
+            <p>Puzzles from beginner level to mildly evil. Teams of two.</p>
+            <p class="event-meta">12 March &middot; 2:00 pm &middot; Lab C-202</p>
+          </article>
+
+          <article class="event-card">
+            <p class="event-tag">Design</p>
+            <h3>UI/UX Jam</h3>
+            <p>Redesign one campus problem in five hours. Figma or paper.</p>
+            <p class="event-meta">13 March &middot; 9:30 am &middot; Studio C-105</p>
+          </article>
+
+          <article class="event-card">
+            <p class="event-tag">Quiz</p>
+            <h3>Tech Quiz</h3>
+            <p>Three rounds of CS trivia. No phones, no search engines.</p>
+            <p class="event-meta">12 March &middot; 5:00 pm &middot; Seminar Hall</p>
+          </article>
+
+          <article class="event-card">
+            <p class="event-tag">Startup</p>
+            <h3>Ideathon</h3>
+            <p>Pitch a product in six slides. Best pitch gets mentoring.</p>
+            <p class="event-meta">13 March &middot; 11:00 am &middot; Room C-204</p>
+          </article>
+
+          <article class="event-card">
+            <p class="event-tag">Data</p>
+            <h3>Datathon</h3>
+            <p>Clean, query and explain a messy public dataset. Teams of two.</p>
+            <p class="event-meta">13 March &middot; 1:30 pm &middot; Lab C-203</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="sponsors">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Powered by</p>
+          <h2>Our sponsors</h2>
+          <p>They pay for the food, the prizes and the very large banner.</p>
+        </div>
+
+        <div class="sponsor-grid">
+          <div class="sponsor-card"><img src="assets/sponsor-technova.svg" alt="TechNova" width="150" height="34"></div>
+          <div class="sponsor-card"><img src="assets/sponsor-byteworks.svg" alt="ByteWorks" width="150" height="34"></div>
+          <div class="sponsor-card"><img src="assets/sponsor-cloudedge.svg" alt="CloudEdge" width="150" height="34"></div>
+          <div class="sponsor-card"><img src="assets/sponsor-dataforge.svg" alt="DataForge" width="150" height="34"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p class="footer-title">Yantra '27</p>
+        <p>Annual tech fest, Department of Computer Science.</p>
+      </div>
+      <div class="footer-links">
+        <p><a href="mailto:yantra@cse.example.edu">yantra@cse.example.edu</a></p>
+        <p><a href="#">Code of conduct</a> &middot; <a href="#">Campus map</a></p>
+      </div>
+    </div>
+    <div class="wrap">
+      <p class="footer-note">&copy; <span id="year">2026</span> CSE Student Council. Built by students, for students.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

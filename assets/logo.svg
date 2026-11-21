@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Yantra logo">
+  <rect width="48" height="48" rx="11" fill="#12161d"/>
+  <path d="M14 33 24 13 34 33" fill="none" stroke="#f0b429" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M18.6 27.4h10.8" stroke="#f0b429" stroke-width="3.4" stroke-linecap="round"/>
+  <circle cx="24" cy="13" r="2.6" fill="#0f5ea8"/>
+</svg>
