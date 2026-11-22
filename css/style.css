@@ -324,6 +324,11 @@ section[id] {
   color: #6b7280;
 }
 
+.event-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(18, 22, 29, 0.09);
+}
+
 /* sponsors */
 
 .sponsor-grid {
