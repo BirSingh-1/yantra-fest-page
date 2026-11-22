@@ -10,6 +10,14 @@ navToggle.addEventListener('click', function () {
   siteNav.classList.toggle('is-open', !isOpen);
 });
 
+// Close the mobile menu after a link is clicked, otherwise it stays open
+siteNav.addEventListener('click', function (event) {
+  if (event.target.tagName === 'A' && siteNav.classList.contains('is-open')) {
+    navToggle.setAttribute('aria-expanded', 'false');
+    siteNav.classList.remove('is-open');
+  }
+});
+
 // Countdown to the opening ceremony
 const FEST_START = new Date('2027-03-12T09:00:00+05:30');
 const pad = (n) => String(n).padStart(2, '0');
