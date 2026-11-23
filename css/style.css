@@ -151,12 +151,54 @@ section[id] {
 /* hero */
 
 .hero {
-  padding: 96px 24px 72px;
+  padding: 112px 24px 64px;
   background:
     radial-gradient(circle at 18% 8%, rgba(15, 94, 168, 0.55), transparent 46%),
     radial-gradient(circle at 84% 90%, rgba(240, 180, 41, 0.22), transparent 42%),
     var(--ink);
   color: #fff;
+}
+
+.schedule-day {
+  margin-bottom: 30px;
+}
+
+.schedule-day h3 {
+  font-size: 1.05rem;
+  margin-bottom: 10px;
+}
+
+.schedule-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border: 1px solid var(--line);
+  font-size: 0.94rem;
+}
+
+.schedule-table th,
+.schedule-table td {
+  padding: 11px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+}
+
+.schedule-table th {
+  background: #faf7f0;
+  font-size: 0.76rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.schedule-table tr:last-child td {
+  border-bottom: 0;
+}
+
+.schedule-table td:first-child {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  color: var(--accent-dark);
 }
 
 .hero-inner {
