@@ -151,12 +151,88 @@ section[id] {
 /* hero */
 
 .hero {
-  padding: 96px 24px 72px;
+  padding: 88px 24px 72px;
   background:
     radial-gradient(circle at 18% 8%, rgba(15, 94, 168, 0.55), transparent 46%),
     radial-gradient(circle at 84% 90%, rgba(240, 180, 41, 0.22), transparent 42%),
     var(--ink);
   color: #fff;
+}
+
+.signup {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px 22px;
+  max-width: 760px;
+  padding: 28px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.field label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.95rem;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  border-color: var(--accent);
+  outline: 2px solid rgba(15, 94, 168, 0.3);
+  outline-offset: 1px;
+}
+
+.field-wide {
+  grid-column: 1 / -1;
+}
+
+.field-error {
+  min-height: 1.1em;
+  margin: 5px 0 0;
+  font-size: 0.78rem;
+  color: #b3261e;
+}
+
+.field.has-error input,
+.field.has-error select {
+  border-color: #b3261e;
+}
+
+.signup .btn {
+  grid-column: 1 / -1;
+  justify-self: start;
+  border: 0;
+  cursor: pointer;
+}
+
+.signup-note {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+}
+
+.form-status {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-size: 0.9rem;
+  color: #1b6b3a;
 }
 
 .hero-inner {
@@ -410,6 +486,10 @@ section[id] {
 }
 
 @media (max-width: 640px) {
+  .signup {
+    grid-template-columns: 1fr;
+  }
+
   .hero {
     padding: 64px 20px 56px;
   }
