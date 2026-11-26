@@ -14,7 +14,7 @@ Then visit http://localhost:8000.
 
 ## Sections
 
-The page has five sections: hero, events, schedule, sponsors and footer.
+The page has six sections: hero, events, schedule, registration, sponsors and footer.
 
 ## Folder layout
 
@@ -28,6 +28,8 @@ The page has five sections: hero, events, schedule, sponsors and footer.
   dates move.
 - Since there is nothing to build, the folder can go on GitHub Pages as it is.
 - Event times are made up until the council confirms the final schedule.
+- The signup form validates the fields and saves entries in localStorage;
+  nothing is sent to a server yet.
 
 ## Credits
 

@@ -43,6 +43,72 @@ function tick() {
 const timer = setInterval(tick, 1000);
 tick();
 
+// Registration form. Fields are checked here and the entry is kept in
+// localStorage; there is no backend yet, the council exports the list by hand.
+const signupForm = document.getElementById('signupForm');
+
+if (signupForm) {
+  const showError = (field, message) => {
+    const box = signupForm.querySelector(`[data-error-for="${field}"]`);
+    const wrapper = box.closest('.field');
+    box.textContent = message;
+    wrapper.classList.toggle('has-error', Boolean(message));
+  };
+
+  signupForm.addEventListener('submit', function (event) {
+    event.preventDefault();
+
+    const field = (id) => signupForm.elements[id].value.trim();
+    const name = field('name');
+    const email = field('email');
+    const phone = field('phone');
+    const choice = field('event');
+    let valid = true;
+
+    if (name.length < 3) {
+      showError('name', 'Please write your full name.');
+      valid = false;
+    } else {
+      showError('name', '');
+    }
+
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      showError('email', 'That does not look like an email address.');
+      valid = false;
+    } else {
+      showError('email', '');
+    }
+
+    if (!/^[6-9]\d{9}$/.test(phone)) {
+      showError('phone', 'Enter a 10 digit Indian mobile number.');
+      valid = false;
+    } else {
+      showError('phone', '');
+    }
+
+    if (!choice) {
+      showError('event', 'Pick an event.');
+      valid = false;
+    } else {
+      showError('event', '');
+    }
+
+    const status = document.getElementById('formStatus');
+
+    if (!valid) {
+      status.textContent = '';
+      return;
+    }
+
+    const saved = JSON.parse(localStorage.getItem('yantraRegistrations') || '[]');
+    saved.push({ name, email, phone, event: choice });
+    localStorage.setItem('yantraRegistrations', JSON.stringify(saved));
+
+    status.textContent = `Thanks ${name.split(' ')[0]}, your entry for ${choice} is saved.`;
+    signupForm.reset();
+  });
+}
+
 // Footer year, so I don't have to edit it every January
 const yearEl = document.getElementById('year');
 if (yearEl) {

@@ -38,11 +38,11 @@
       <div class="wrap hero-inner">
         <p class="eyebrow">12-13 March 2027 &middot; CSE Block, Room C-204</p>
         <h1>Build something<br>you can brag about.</h1>
-        <p class="tagline">Two days of workshops, talks and demos. The full agenda is below.</p>
+        <p class="tagline">Two days of workshops, talks and demos. Check the agenda, then grab one of the 120 seats.</p>
 
         <div class="hero-actions">
           <a class="btn btn-primary" href="#events">See the events</a>
-          <a class="btn btn-ghost" href="#sponsors">Our sponsors</a>
+          <a class="btn btn-ghost" href="#register">Register now</a>
         </div>
 
         <div class="countdown" id="countdown" aria-label="Time left until the fest">
@@ -150,6 +150,59 @@
             </tbody>
           </table>
         </div>
+      </div>
+    </section>
+
+    <section class="section" id="register">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Sign up</p>
+          <h2>Register for Yantra '27</h2>
+          <p>One form per participant. You can enter more than one event, we will confirm both at the desk.</p>
+        </div>
+
+        <form class="signup" id="signupForm" novalidate>
+          <div class="field">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" autocomplete="name" placeholder="As printed on your ID card">
+            <p class="field-error" data-error-for="name"></p>
+          </div>
+
+          <div class="field">
+            <label for="email">College email</label>
+            <input type="email" id="email" name="email" autocomplete="email" placeholder="you@college.edu.in">
+            <p class="field-error" data-error-for="email"></p>
+          </div>
+
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone" inputmode="numeric" autocomplete="tel" placeholder="10 digits">
+            <p class="field-error" data-error-for="phone"></p>
+          </div>
+
+          <div class="field">
+            <label for="event">First choice</label>
+            <select id="event" name="event">
+              <option value="">Select an event</option>
+              <option>Code Sprint</option>
+              <option>Capture the Flag</option>
+              <option>UI/UX Jam</option>
+              <option>Tech Quiz</option>
+              <option>Ideathon</option>
+              <option>Datathon</option>
+            </select>
+            <p class="field-error" data-error-for="event"></p>
+          </div>
+
+          <div class="field field-wide">
+            <label for="notes">Anything we should know? (optional)</label>
+            <textarea id="notes" name="notes" rows="3" placeholder="Dietary needs, accessibility, team mates"></textarea>
+          </div>
+
+          <button class="btn btn-primary" type="submit">Submit registration</button>
+          <p class="signup-note">You will get a confirmation mail within two days. Seats are held for 48 hours.</p>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
       </div>
     </section>
 
