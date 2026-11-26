@@ -14,7 +14,7 @@ Then visit http://localhost:8000.
 
 ## Sections
 
-The page has four sections: hero, events, sponsors and footer.
+The page has five sections: hero, events, registration, sponsors and footer.
 
 ## Folder layout
 
