@@ -4,6 +4,8 @@ Landing page for Yantra '27, the annual tech fest of the CSE department
 (12-13 March 2027). It is a static site: plain HTML, one stylesheet and a
 small JS file. No frameworks, no build step.
 
+The source is on GitHub: https://github.com/BirSingh-1/yantra-fest-page.
+
 ## Running it locally
 
 Just open `index.html`, or serve the folder if you want a proper URL:
