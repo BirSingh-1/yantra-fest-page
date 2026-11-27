@@ -31,6 +31,17 @@ The page has six sections: hero, events, schedule, registration, sponsors and fo
 - The signup form validates the fields and saves entries in localStorage;
   nothing is sent to a server yet.
 
+## FAQ
+
+**Do I need to register for every event?**
+Yes, but one form is enough. Mention the event and we will add you to the list.
+
+**Is food included?**
+Lunch is included for registered participants on both days.
+
+**Can first years take part?**
+Yes. The Code Sprint has a separate first year leaderboard.
+
 ## Credits
 
 Written by Bir Mahinder Singh for the UCS745 (Cloud and DevOps) lab assignment.
